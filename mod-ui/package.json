@@ -1,0 +1,17 @@
+﻿{
+  "name": "jiujilvbaoshi-mod",
+  "version": "1.0.0",
+  "description": "Modern open-source modifier UI for Jiujilvbaoshi",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --enable-logging"
+  },
+  "keywords": ["pokemon", "modifier", "electron"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "electron": "^35.0.0"
+  }
+}
+
