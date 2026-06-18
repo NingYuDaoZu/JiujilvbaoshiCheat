@@ -1,0 +1,13 @@
+Debug/
+*.obj
+*.pdb
+*.ilk
+*.pch
+*.idb
+vc60.idb
+vc60.pdb
+*.opt
+*.ncb
+*.plg
+*.suo
+*.user
