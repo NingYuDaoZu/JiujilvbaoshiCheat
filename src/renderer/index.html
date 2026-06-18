@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>究极绿宝石 修改器</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>究极绿宝石 修改器</h1>
+      <p class="subtitle">性格修改器</p>
+    </header>
+
+    <section class="card">
+      <div class="status-bar">
+        <span id="connDot" class="dot dot-red"></span>
+        <span id="connText" class="conn-text">未连接</span>
+        <button id="attachBtn" class="btn-sm" type="button">连接模拟器</button>
+      </div>
+    </section>
+
+    <section class="card" id="mainPanel" style="display:none">
+      <h2 class="section-title">性格修改</h2>
+      <div class="field">
+        <label>当前性格</label>
+        <div id="currentNature" class="current-val">--</div>
+      </div>
+      <div class="field">
+        <label for="natureSelect">目标性格</label>
+        <select id="natureSelect"></select>
+      </div>
+      <div class="actions">
+        <button id="readBtn" class="btn-secondary" type="button">读取当前</button>
+        <button id="applyBtn" class="btn-primary" type="button">应用修改</button>
+      </div>
+      <p id="status" class="status" aria-live="polite"></p>
+    </section>
+
+    <section class="card" id="infoPanel">
+      <h2 class="section-title">使用说明</h2>
+      <ol class="help-list">
+        <li>打开 VisualBoyAdvance 模拟器并加载究极绿宝石 ROM</li>
+        <li>进入游戏后点击上方“连接模拟器”</li>
+        <li>选择目标性格后点击“应用修改”</li>
+      </ol>
+      <p class="note">注意：部分操作需要以管理员权限运行本程序</p>
+    </section>
+
+    <footer><span>基于原始 C++ 修改器重构</span></footer>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>
